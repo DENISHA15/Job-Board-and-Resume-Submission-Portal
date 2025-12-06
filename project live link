@@ -1,0 +1,15 @@
+This is a full-stack MERN (MongoDB, Express, React, Node.js) project designed as a Job Board where employers can post job openings and applicants can submit their resumes. It includes both frontend and backend integration, making it a complete end-to-end application.
+View the deployed project here:  
+job-board-resume-submission-portal.vercel.app
+- View available job postings  
+- Search and filter jobs  
+- Submit resume through application form  
+- Responsive and clean UI  
+- Add new job openings  
+- View submitted resumes (if connected)  
+- Manage job listings (create/update/delete)
+**Frontend:** React, HTML, CSS, JavaScript  
+**Backend:** Node.js, Express.js  
+**Database:** MongoDB  
+**Deployment:** Vercel (Frontend), Render/Railway (Backend)
+
